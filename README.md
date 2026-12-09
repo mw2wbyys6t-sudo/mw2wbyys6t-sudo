@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-My name is 0mecihuatl.# Hi there, I'm [你的名字] 👋
+My name is 0mecihuatl.
 
 > *"An avid learner and practitioner in the field of Artificial Intelligence, currently studying at university."*
 
