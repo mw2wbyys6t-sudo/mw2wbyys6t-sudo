@@ -20,7 +20,7 @@ My name is 0mecihuatl.# Hi there, I'm [你的名字] 👋
 
 I'm a university student who is constantly learning and practicing in the AI field. Beyond technology, I'm also a big fan of **Anime (二次元)** and **Mythology**. I have a deep appreciation for **Utopian romantic narratives**.
 
-我目前是一名在人工智能领域不断学习且实践的在校大学生。同时我还是一名二次元爱好者及神话故事爱好者，我很喜欢乌托邦式的浪漫情节。
+
 ---
 
 ### 🛠️ Tech Stack
